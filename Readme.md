@@ -2,10 +2,6 @@
 
 A production-ready intelligent maintenance issue routing system for Walmart stores, featuring AI-powered classification, smart technician assignment, and real-time SLA monitoring.
 
-## Demo Video Link
-
-https://www.youtube.com/watch?v=CgEPBP2ZdaI
-
 ## Features
 
 ### 🤖 AI-Powered Intelligence
